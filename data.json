@@ -24,7 +24,7 @@
   "reposCreated": 9,
   "commitsInOwnRepos": 48,
   "languages": 2,
-  "posts": 1
+  "posts": 2
  },
  "days": {
   "2026-01-04": 0,
@@ -617,6 +617,18 @@
   }
  ],
  "posts": [
+  {
+   "title": "My 2027 goals: TypeScript, real LLM pipelines, and one side project that finally ships",
+   "date": "2026-12-31",
+   "url": "https://dev.to/mxnxsh/my-2027-goals-typescript-real-llm-pipelines-and-one-side-project-that-finally-ships-3noa",
+   "tags": [
+    "newyearchallenge",
+    "typescript",
+    "ai",
+    "career"
+   ],
+   "reactions": 0
+  },
   {
    "title": "Hacktoberfest 2020",
    "date": "2020-10-17",
