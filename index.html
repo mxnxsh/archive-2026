@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 Archive — Manish Choudhary</title>
+<meta name="description" content="A personal archive of 2026: every public contribution, the nine repositories started, and the months where almost nothing happened.">
+<meta property="og:title" content="2026 Archive — Manish Choudhary">
+<meta property="og:description" content="One developer's year in commits, projects and quiet months. Generated from the GitHub API.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' fill='%230e1110'/%3E%3Crect x='3' y='3' width='4' height='4' fill='%237ee0a8'/%3E%3Crect x='9' y='9' width='4' height='4' fill='%237ee0a8'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#grid">Skip to the grid</a>
+
+<header class="topbar">
+  <span class="mark">2026<span class="dot">·</span>ARCHIVE</span>
+  <span class="who">Manish Choudhary <span class="muted">/ @mxnxsh</span></span>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">A personal archive of one year</p>
+    <h1>Every public commit,<br>every quiet month.</h1>
+    <p class="lede" id="lede">Loading the year…</p>
+    <div class="statrow" id="statrow" aria-label="Headline numbers for 2026"></div>
+  </section>
+
+  <section id="grid" class="block">
+    <div class="blockhead">
+      <h2><span class="num">01</span> The grid</h2>
+      <p class="sub">365 days, one square each. Hover or focus a day to read it. On a phone, scroll the grid sideways.</p>
+    </div>
+    <div class="heatmap-wrap">
+      <div class="monthlabels" id="monthlabels"></div>
+      <div class="heatmap-body">
+        <div class="daylabels" aria-hidden="true"><span>Mon</span><span>Wed</span><span>Fri</span></div>
+        <div class="heatmap" id="heatmap" role="img" aria-label="Contribution calendar for 2026"></div>
+      </div>
+      <div class="readout" id="readout" aria-live="polite">—</div>
+      <div class="legend"><span class="muted">less</span><i data-l="0"></i><i data-l="1"></i><i data-l="2"></i><i data-l="3"></i><i data-l="4"></i><span class="muted">more</span></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="blockhead">
+      <h2><span class="num">02</span> The year, month by month</h2>
+      <p class="sub">Click a month to read what was happening in it.</p>
+    </div>
+    <div class="months" id="months"></div>
+    <div class="monthpanel" id="monthpanel" aria-live="polite"></div>
+  </section>
+
+  <section class="block">
+    <div class="blockhead">
+      <h2><span class="num">03</span> The stack</h2>
+      <p class="sub">Nine repositories started in 2026, oldest first.</p>
+    </div>
+    <ol class="stack" id="stack"></ol>
+  </section>
+
+  <section class="block two">
+    <div>
+      <div class="blockhead">
+        <h2><span class="num">04</span> When the work happened</h2>
+        <p class="sub">Contributions by weekday.</p>
+      </div>
+      <div class="weekday" id="weekday"></div>
+    </div>
+    <div>
+      <div class="blockhead">
+        <h2><span class="num">05</span> What it was written in</h2>
+        <p class="sub">Primary language of the 2026 repositories.</p>
+      </div>
+      <div class="langs" id="langs"></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <div class="blockhead">
+      <h2><span class="num">06</span> The shelf</h2>
+      <p class="sub">Posts published on DEV.</p>
+    </div>
+    <div class="shelf" id="shelf"></div>
+  </section>
+
+  <section class="block note">
+    <div class="blockhead">
+      <h2><span class="num">07</span> What the grid says</h2>
+    </div>
+    <div class="prose">
+      <p>I started this archive expecting it to look better than it does. January to April hold five contributions between them. If I had written this from memory I would have said 2026 was a year of steady work, and the grid would have quietly disagreed.</p>
+      <p>The shape that is actually there is a slow start, a switch in May, and a second half where repositories arrived faster than I could finish them. Nine projects started. The two I care about, PulseGuard and the AI trading platform, both began after September.</p>
+      <p>Two things I did not expect to see. Sunday is my busiest day by a distance, so most of what I build I build on the day I am supposed to be resting. And my longest streak is three days, which is a less flattering number than I would have guessed, and the honest one.</p>
+      <p>Everything on this page is generated from my GitHub contribution graph and the GitHub REST API. Nothing is retouched, including the flat parts.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p id="sources">Sources: GitHub contribution graph, GitHub REST API, DEV Community API.</p>
+  <p class="muted">Built for the DEV New Year Challenge, prompt: Build Your 2026 Archive. <a href="https://github.com/mxnxsh/archive-2026">Source on GitHub</a>.</p>
+</footer>
+
+<script src="app.js"></script>
+</body>
+</html>
